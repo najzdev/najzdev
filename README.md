@@ -45,21 +45,6 @@ const hamza = {
 
 ---
 
-## Featured Projects
-
-| Project | Description | Stack | Stars |
-|:--|:--|:--|:-:|
-| **[smart-retail-shelf-monitoring](https://github.com/najzdev/smart-retail-shelf-monitoring)** | Real-time shelf product counting with computer vision on a Raspberry Pi | `Python` `YOLO` `Raspberry Pi` | ![](https://img.shields.io/github/stars/najzdev/smart-retail-shelf-monitoring?style=flat-square&color=F525F7&label=) |
-| **[Sleep-Alert-Car-Camera](https://github.com/najzdev/Sleep-Alert-Car-Camera-Image-Classification-System)** | Driver drowsiness detection with edge-vision analytics | `Python` `OpenCV` | ![](https://img.shields.io/github/stars/najzdev/Sleep-Alert-Car-Camera-Image-Classification-System?style=flat-square&color=F525F7&label=) |
-| **[Nora_therapist_AI](https://github.com/najzdev/Nora_therapist_AI)** | Moroccan AI chatbot supporting young people's mental health | `Python` `Botpress` | ![](https://img.shields.io/github/stars/najzdev/Nora_therapist_AI?style=flat-square&color=F525F7&label=) |
-| **[quran-sunnah-remainder](https://github.com/najzdev/quran-sunnah-remainder)** | Image API serving a random Quran verse or hadith, embeddable in any README | `Node.js` `Vercel` | ![](https://img.shields.io/github/stars/najzdev/quran-sunnah-remainder?style=flat-square&color=F525F7&label=) |
-| **[rosettaWizard](https://github.com/najzdev/rosettaWizard)** | Chrome extension that extends usage hours on university Rosetta Stone accounts | `JavaScript` `Chrome API` | ![](https://img.shields.io/github/stars/najzdev/rosettaWizard?style=flat-square&color=F525F7&label=) |
-| **[chatgpt-Whatsapp-Bot](https://github.com/najzdev/chatgpt-Whatsapp-Bot)** | ChatGPT-powered WhatsApp bot | `Go` `OpenAI API` | ![](https://img.shields.io/github/stars/najzdev/chatgpt-Whatsapp-Bot?style=flat-square&color=F525F7&label=) |
-
-<p align="right"><a href="https://github.com/najzdev?tab=repositories">See all repositories →</a></p>
-
----
-
 ## Tech Stack
 
 <table align="center">
