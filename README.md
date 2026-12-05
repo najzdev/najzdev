@@ -1,5 +1,5 @@
 <!-- ═════════════════════════ HEADER ═════════════════════════ -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F525F7,50:7B2FF7,100:0D1117&height=180&section=header&text=Hamza%20Labbaalli&fontSize=48&fontColor=ffffff&fontAlignY=35&desc=Computer%20Engineer%20%C2%B7%20Full%20Stack%20%C2%B7%20AI%20%26%20IoT&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="Hamza Labbaalli banner" />
+<img src="./assets/banner.svg" width="100%" alt="Hamza Labbaalli banner" />
 
 <p align="center">
   <a href="https://github.com/najzdev">
@@ -10,12 +10,12 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=F525F7&center=true&vCenter=true&width=700&lines=Salam%2C+I'm+Hamza+Labbaalli;Hackathon+Winner+2026;Trusted+by+100%2B+clients+%C2%B7+5-star+Google+rating;Full+Stack+Developer+%C2%B7+Master's+Student;AI+%C2%B7+ML+%C2%B7+Cybersecurity+%C2%B7+IoT;Based+in+Morocco" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=F525F7&center=true&vCenter=true&width=700&lines=Salam%2C+I'm+Hamza+Labbaalli;RamadanIA+National+Hackathon+Winner;Trusted+by+100%2B+clients+%C2%B7+5-star+Google+rating;Full+Stack+Developer+%C2%B7+Master's+Student;AI+%C2%B7+ML+%C2%B7+Cybersecurity+%C2%B7+IoT;Based+in+Morocco" alt="Typing SVG" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Hackathon-Winner_2026-F525F7?style=flat-square" alt="Hackathon Winner" />
+  <img src="https://img.shields.io/badge/RamadanIA_Hackathon-National_Winner-F525F7?style=flat-square" alt="RamadanIA national hackathon winner" />
   <img src="https://img.shields.io/badge/5--Star_Rating-100%2B_Clients-F8D866?style=flat-square" alt="100+ clients" />
   <img src="https://img.shields.io/badge/Master-IISE-7B2FF7?style=flat-square" alt="Master IISE" />
   <img src="https://komarev.com/ghpvc/?username=najzdev&label=Profile%20Views&base=13849&color=blueviolet&style=flat-square" alt="Profile views" />
@@ -34,15 +34,15 @@
 ## About Me
 
 ```ts
-const hamza: Engineer = {
-  role:       "Full-Stack Developer",
-  education:  "Master's in Computer Engineering — IISE",
+const hamza = {
+  role:       "Full-stack developer and computer engineering master's student at IISE",
   location:   "Morocco",
-  focus:      ["AI / ML", "IoT & Embedded", "Cybersecurity", "Web"],
-  building:   "Smart tools that help businesses scale",
-  track:      { clients: "100+", googleRating: 5.0, hackathons: ["Winner 2026"] },
-  askMeAbout: ["Edge computer vision", "Next.js & MERN", "Raspberry Pi & Arduino"],
-  openTo:     ["Freelance", "Collaborations", "Internships"],
+  award:      "Winner of the RamadanIA national hackathon",
+  clients:    "Shipped work for 100+ clients, rated 5 stars on Google",
+  work:       "Web apps for businesses, computer vision on Raspberry Pi, AI chatbots",
+  stack:      ["Next.js", "Node.js", "Laravel", "Python", "OpenCV", "YOLO"],
+  learning:   ["Cybersecurity", "Embedded ML"],
+  askMeAbout: ["Running vision models on small devices", "Building with the MERN stack"],
 };
 ```
 
@@ -110,8 +110,8 @@ const hamza: Engineer = {
          alt="Quran and Sunnah Reminder" width="450" />
   </a>
   <br />
-  <sub>A fresh verse or hadith on every visit — <a href="https://quran-sunnah-remainder.vercel.app/ayat/image">use it in your own README</a>.</sub>
+  <sub>A fresh verse or hadith on every visit. <a href="https://quran-sunnah-remainder.vercel.app/ayat/image">Use it in your own README</a>.</sub>
 </p>
 
 <!-- ═════════════════════════ FOOTER ═════════════════════════ -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:7B2FF7,100:F525F7&height=110&section=footer" width="100%" alt="footer" />
+<img src="./assets/footer.svg" width="100%" alt="footer" />
