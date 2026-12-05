@@ -1,6 +1,3 @@
-<!-- ═════════════════════════ HEADER ═════════════════════════ -->
-<img src="./assets/banner.svg" width="100%" alt="Hamza Labbaalli banner" />
-
 <p align="center">
   <a href="https://github.com/najzdev">
     <img src="https://raw.githubusercontent.com/hlnajz/assets/refs/heads/main/ezgif-7dd263123310df87.gif"
@@ -113,5 +110,3 @@ const hamza = {
   <sub>A fresh verse or hadith on every visit. <a href="https://quran-sunnah-remainder.vercel.app/ayat/image">Use it in your own README</a>.</sub>
 </p>
 
-<!-- ═════════════════════════ FOOTER ═════════════════════════ -->
-<img src="./assets/footer.svg" width="100%" alt="footer" />
