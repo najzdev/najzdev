@@ -32,13 +32,11 @@
 
 ```ts
 const hamza = {
-  role:       "Full-stack developer and computer engineering master's student at IISE",
+  role:       "Full-stack IoT AI Enginner ,MSc",
   location:   "Morocco",
   award:      "Winner of the RamadanIA national hackathon",
   clients:    "Shipped work for 100+ clients, rated 5 stars on Google",
-  work:       "Web apps for businesses, computer vision on Raspberry Pi, AI chatbots",
-  stack:      ["Next.js", "Node.js", "Laravel", "Python", "OpenCV", "YOLO"],
-  learning:   ["Cybersecurity", "Embedded ML"],
+  work:       "Web apps for businesses, computer vision IoT solutions, Raspberry Pi, AI ML",
   askMeAbout: ["Running vision models on small devices", "Building with the MERN stack"],
 };
 ```
