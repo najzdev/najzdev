@@ -1,6 +1,6 @@
 name: Generate profile cards
 
-# Builds the stats card and publishes them to the
+# Builds the stats card + contribution snake and publishes them to the
 # `output` branch, so the README never depends on rate-limited public instances.
 # Optional: add a classic PAT (scopes: read:user, repo) as secret METRICS_TOKEN
 # to include private-repo activity; otherwise the built-in token is used.
@@ -24,6 +24,14 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
+      - name: Contribution snake
+        uses: Platane/snk@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-snake.svg
+            dist/github-snake-dark.svg?palette=github-dark&color_snake=#F525F7
+
       - name: Stats card
         uses: lowlighter/metrics@v3.34
         with:
@@ -43,7 +51,7 @@ jobs:
           plugin_languages_ignored: html, css, scss, hack
 
       - name: Collect renders
-        run: mkdir -p dist && sudo cp /metrics_renders/metrics.svg dist/ && ls -la dist
+        run: sudo cp /metrics_renders/metrics.svg dist/ && ls -la dist
 
       - name: Publish to output branch
         uses: crazy-max/ghaction-github-pages@v4
