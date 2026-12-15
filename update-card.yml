@@ -1,0 +1,31 @@
+name: Update GitHub card
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["scripts/generate_card.py"]
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Generate card
+        env:
+          GH_TOKEN: ${{ secrets.GH_PAT }}
+          GH_LOGIN: najzdev
+          CARD_NAME: Hamza Labbaalli
+        run: python scripts/generate_card.py
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add github-card.svg
+          git diff --cached --quiet || git commit -m "chore: update github card"
+          git push
