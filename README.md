@@ -76,7 +76,7 @@ const hamza = {
 
 ## GitHub Activity
 
-<h2 align="center">GitHub Activity</h2>
+
 
 <p align="center">
   <img src="github-card.svg" alt="najzdev GitHub stats" width="100%" />
@@ -88,8 +88,8 @@ const hamza = {
 
 <p align="center">
   <a href="https://github.com/najzdev/quran-sunnah-remainder">
-    <img src="https://quran-sunnah-remainder.vercel.app/ayat/image?theme=dark&type=horizontal&width=500&height=250"
-         alt="Quran and Sunnah Reminder" width="450" />
+    <img src="https://quran-sunnah-remainder.vercel.app/ayat/image?theme=dark&type=horizontal&width=950&height=350"
+         alt="Quran and Sunnah Reminder" width="950" />
   </a>
   <br />
   <sub>A fresh verse or hadith on every visit. <a href="https://quran-sunnah-remainder.vercel.app/ayat/image">Use it in your own README</a>.</sub>
