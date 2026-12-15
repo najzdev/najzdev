@@ -22,7 +22,7 @@ def gql(query):
 def fetch():
     base = gql(f'''{{ user(login:"{LOGIN}") {{ createdAt
       pullRequests {{ totalCount }} issues {{ totalCount }}
-      repositoriesContributedTo(first:1, contributionTypes:[COMMIT,ISSUE,PULLREQUEST,REPOSITORY]) {{ totalCount }}
+      repositoriesContributedTo(first:1, contributionTypes:[COMMIT,ISSUE,PULL_REQUEST,REPOSITORY]) {{ totalCount }}
       repositories(first:100, ownerAffiliations:OWNER, isFork:false) {{ nodes {{ stargazerCount }} }} }} }}''')["user"]
     first_year = int(base["createdAt"][:4])
     years = range(first_year, date.today().year + 1)
