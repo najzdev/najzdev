@@ -76,9 +76,10 @@ const hamza = {
 
 ## GitHub Activity
 
+<h2 align="center">GitHub Activity</h2>
+
 <p align="center">
-  <img height="165" src="https://github-readme-streak-stats.entelecheia.me?user=najzdev&theme=dracula&hide_border=true&ring=F525F7&fire=F525F7&currStreakLabel=F525F7" alt="GitHub Streak" />
-  <img src="https://awesome-github-stats.azurewebsites.net/user-stats/najzdev?cardType=level&theme=dracula&preferLogin=false&hide_border=true" alt="GitHub Stats" height="110"/>
+  <img src="github-card.svg" alt="najzdev GitHub stats" width="100%" />
 </p>
 
 ---
