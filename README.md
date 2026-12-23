@@ -47,10 +47,6 @@ const hamza = {
 
 <table align="center">
   <tr>
-    <td align="right"><sub><b>AI / ML</b></sub></td>
-    <td><img src="https://skillicons.dev/icons?i=py,tensorflow,pytorch,sklearn,opencv,matlab&theme=dark&perline=8" height="40" alt="AI / ML" /></td>
-  </tr>
-  <tr>
     <td align="right"><sub><b>Frontend</b></sub></td>
     <td><img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,redux,html,css&theme=dark&perline=8" height="40" alt="Frontend" /></td>
   </tr>
@@ -59,18 +55,57 @@ const hamza = {
     <td><img src="https://skillicons.dev/icons?i=nodejs,express,laravel,php,spring,java,go,cpp&theme=dark&perline=8" height="40" alt="Backend" /></td>
   </tr>
   <tr>
+    <td align="right"><sub><b>Cloud &amp; DevOps</b></sub></td>
+    <td><img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,azure,gcp,terraform,git,vercel&theme=dark&perline=8" height="40" alt="Cloud / DevOps" /></td>
+  </tr>
+  <tr>
+    <td align="right"><sub><b>AI / ML</b></sub></td>
+    <td><img src="https://skillicons.dev/icons?i=py,tensorflow,pytorch,sklearn,opencv,matlab&theme=dark&perline=8" height="40" alt="AI / ML" /></td>
+  </tr>
+  <tr>
+    <td align="right"><sub><b>IoT &amp; Robotics</b></sub></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=arduino,raspberrypi,ros&theme=dark&perline=8" height="40" alt="IoT &amp; Robotics" />
+      <img src="https://img.shields.io/badge/MQTT-1f2428?style=flat-square&logo=eclipse-mosquitto&logoColor=C056F0" height="24" alt="MQTT" />
+      <img src="https://img.shields.io/badge/ESP32%20%2F%20Proteus-1f2428?style=flat-square&logoColor=white" height="24" alt="ESP32 / Proteus" />
+      <img src="https://img.shields.io/badge/VHDL%20%2F%20FPGA-1f2428?style=flat-square&logoColor=white" height="24" alt="VHDL / FPGA" />
+    </td>
+  </tr>
+  <tr>
+    <td align="right"><sub><b>Cybersecurity</b></sub></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=kali,linux,bash&theme=dark&perline=8" height="40" alt="Cybersecurity" />
+      <img src="https://img.shields.io/badge/Wireshark-1f2428?style=flat-square&logo=wireshark&logoColor=1679A7" height="24" alt="Wireshark" />
+      <img src="https://img.shields.io/badge/Nmap-1f2428?style=flat-square&logoColor=white" height="24" alt="Nmap" />
+    </td>
+  </tr>
+  <tr>
     <td align="right"><sub><b>Databases</b></sub></td>
-    <td><img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,firebase,hadoop&theme=dark&perline=8" height="40" alt="Databases" /></td>
+    <td><img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,firebase&theme=dark&perline=8" height="40" alt="Databases" /></td>
   </tr>
   <tr>
-    <td align="right"><sub><b>Cloud & DevOps</b></sub></td>
-    <td><img src="https://skillicons.dev/icons?i=docker,aws,azure,gcp,linux,bash,git,vercel&theme=dark&perline=8" height="40" alt="Cloud / DevOps" /></td>
+    <td align="right"><sub><b>Big Data</b></sub></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=kafka,grafana&theme=dark&perline=8" height="40" alt="Big Data" />
+      <img src="https://img.shields.io/badge/Hadoop-1f2428?style=flat-square&logo=apachehadoop&logoColor=66CCFF" height="24" alt="Hadoop" />
+      <img src="https://img.shields.io/badge/PySpark-1f2428?style=flat-square&logo=apachespark&logoColor=E25A1C" height="24" alt="PySpark" />
+    </td>
   </tr>
   <tr>
-    <td align="right"><sub><b>IoT & Tools</b></sub></td>
-    <td><img src="https://skillicons.dev/icons?i=arduino,raspberrypi,figma,ps,postman,vscode&theme=dark&perline=8" height="40" alt="IoT and tools" /></td>
+    <td align="right"><sub><b>Blockchain</b></sub></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=solidity&theme=dark&perline=8" height="40" alt="Solidity" />
+      <img src="https://img.shields.io/badge/MetaMask-1f2428?style=flat-square&logo=metamask&logoColor=F6851B" height="24" alt="MetaMask" />
+      <img src="https://img.shields.io/badge/Ethers.js-1f2428?style=flat-square&logo=ethers&logoColor=2535A0" height="24" alt="Ethers.js" />
+      <img src="https://img.shields.io/badge/Hardhat-1f2428?style=flat-square&logo=ethereum&logoColor=FFF100" height="24" alt="Hardhat" />
+    </td>
+  </tr>
+  <tr>
+    <td align="right"><sub><b>Tools</b></sub></td>
+    <td><img src="https://skillicons.dev/icons?i=figma,ps,postman,vscode&theme=dark&perline=8" height="40" alt="Tools" /></td>
   </tr>
 </table>
+
 
 ---
 
