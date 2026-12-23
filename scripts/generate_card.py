@@ -1,4 +1,5 @@
-import base64, json, os, sys, urllib.request
+import json, os, sys, urllib.request
+import xml.etree.ElementTree as ET
 from datetime import date, datetime, timedelta
 
 LOGIN = os.environ.get("GH_LOGIN", "najzdev")
@@ -100,8 +101,11 @@ def render(s):
     import math
     r = 40
     circ = 2 * math.pi * r
-    with open(os.path.join(os.path.dirname(__file__), "..", "logo.png"), "rb") as f:
-        logo = base64.b64encode(f.read()).decode("ascii")
+    logo_path = os.path.join(os.path.dirname(__file__), "..", "logo.svg")
+    logo = ET.parse(logo_path).getroot().find("{http://www.w3.org/2000/svg}path")
+    if logo is None:
+        raise ValueError(f"Logo SVG has no path: {logo_path}")
+    logo_svg = f'<path d="{logo.attrib["d"]}" fill="{logo.attrib["fill"]}" fill-rule="{logo.attrib["fill-rule"]}"/>'
     rows = [("Total Stars", s["stars"], '<path d="M0-6l1.8 3.7 4 .6-2.9 2.8.7 4L0 5.2l-3.6 1.9.7-4L-5.8-1.7l4-.6z" fill="none" stroke="#6DD0F7" stroke-width="1.2"/>'),
             ("Total Commits", short(s["commits"]), '<circle r="5.5" fill="none" stroke="#6DD0F7" stroke-width="1.2"/><path d="M0-3V0l2.5 1.5" fill="none" stroke="#6DD0F7" stroke-width="1.2"/>'),
             ("Total PRs", s["prs"], '<circle cx="-3" cy="-4" r="1.8" fill="none" stroke="#6DD0F7" stroke-width="1.2"/><circle cx="-3" cy="4" r="1.8" fill="none" stroke="#6DD0F7" stroke-width="1.2"/><circle cx="4" cy="4" r="1.8" fill="none" stroke="#6DD0F7" stroke-width="1.2"/><path d="M-3-2.2v4.4M4 2.2V-2l-2-2" fill="none" stroke="#6DD0F7" stroke-width="1.2"/>'),
@@ -122,7 +126,7 @@ text{{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif}}
 .name{{font-family:Georgia,'Times New Roman',serif;font-size:24px;font-weight:700;fill:#FF6B8B}}
 </style>
 <rect width="960" height="240" rx="10" fill="#2D2D3A"/>
-<image x="24" y="24" width="56" height="56" href="data:image/png;base64,{logo}"/>
+<g transform="translate(24,24) scale(0.21875)">{logo_svg}</g>
 <!-- total -->
 <text x="105" y="118" text-anchor="middle" class="num">{s["total"]:,}</text>
 <text x="105" y="148" text-anchor="middle" class="lab">Total Contributions</text>

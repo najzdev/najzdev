@@ -79,7 +79,7 @@ const hamza = {
 
 
 <p align="center">
-  <img src="github-card.svg" alt="najzdev GitHub stats" width="100%" />
+  <img src="github-card.svg?v=logo-vector" alt="najzdev GitHub stats" width="100%" />
 </p>
 
 ---
