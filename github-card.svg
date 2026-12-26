@@ -21,7 +21,7 @@ text{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif}
 <path transform="translate(315,60)" d="M0-10C4-4 8-2 8 4 8 9 4 12 0 12-4 12-8 9-8 4-8 0-5-2-4-6-2-4-1-6 0-10Z" fill="#2D2D3A" stroke="#EB2CF0" stroke-width="2.5" stroke-linejoin="round"/>
 <text x="315" y="115" text-anchor="middle" style="font-size:32px;font-weight:700;fill:#6DD0F7">0</text>
 <text x="315" y="178" text-anchor="middle" style="font-size:15px;font-weight:700;fill:#EB2CF0">Current Streak</text>
-<text x="315" y="200" text-anchor="middle" class="date">Dec 25, 2026</text>
+<text x="315" y="200" text-anchor="middle" class="date">Dec 26, 2026</text>
 <line x1="420" y1="45" x2="420" y2="195" stroke="#fff" stroke-opacity=".8"/>
 <!-- longest -->
 <text x="520" y="118" text-anchor="middle" class="num">102</text>
